@@ -1,0 +1,1172 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produkte - LieferMax Getränkelogistik Software</title>
+    <meta name="description" content="Entdecken Sie die LieferMax Produktpalette: Digitale Lieferscheine, GPS-Tracking, Shop-Integration und mehr für Ihren Getränkefachgroßhandel.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        :root {
+            --primary-red: #D32F2F;
+            --primary-gray: #333333;
+            --secondary-gray: #666666;
+            --light-bg: #F5F5F5;
+            --border: #E0E0E0;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #D32F2F 0%, #E57373 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #D32F2F 0%, #E57373 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="index.html"><div class="flex items-center space-x-3"><img src="assets/images/logo.jpg" alt="LieferMax Logo" class="h-12 w-12 rounded-lg"><h1 class="text-3xl font-bold text-gray-800">LieferMax</h1></div></a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-red-600 font-medium transition">Home</a>
+                        <a href="products.html#liefermax" class="text-gray-600 hover:text-red-600 font-medium transition">LieferMax</a>
+                        <a href="products.html#check" class="text-gray-600 hover:text-red-600 font-medium transition">LM-CHECK</a>
+                        <a href="products.html#map" class="text-gray-600 hover:text-red-600 font-medium transition">LM-MAP</a>
+                        <a href="products.html#shop" class="text-gray-600 hover:text-red-600 font-medium transition">ShopWare & WooCommerce</a>
+                        <a href="products.html#apps" class="text-gray-600 hover:text-red-600 font-medium transition">Bestell App</a>
+                        <a href="https://apps.apple.com/de/app/liefermax/id1349464950" target="_blank" class="gradient-bg text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">
+                            App testen
+                        </a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-red-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 py-4">
+                <div class="flex flex-col space-y-4 px-4">
+                    <a href="index.html" class="text-gray-600 hover:text-red-600 font-medium transition py-2">Home</a>
+                    <a href="products.html#liefermax" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LieferMax</a>
+                    <a href="products.html#check" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LM-CHECK</a>
+                    <a href="products.html#map" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LM-MAP</a>
+                    <a href="products.html#shop" class="text-gray-600 hover:text-red-600 font-medium transition py-2">ShopWare & WooCommerce</a>
+                    <a href="products.html#apps" class="text-gray-600 hover:text-red-600 font-medium transition py-2">Bestell App</a>
+                    <a href="https://apps.apple.com/de/app/liefermax/id1349464950" target="_blank" class="gradient-bg text-white px-6 py-3 rounded-lg font-semibold text-center hover:shadow-lg transition">App testen</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto text-center text-white">
+            <h1 class="text-5xl md:text-6xl font-black mb-6">Unsere Produktpalette</h1>
+            <p class="text-xl text-gray-100 max-w-3xl mx-auto">
+                Komplettlösungen für die digitale Getränkelogistik – von der Tourenplanung bis zur Abrechnung
+            </p>
+        </div>
+    </section>
+
+    <!-- LieferMax App -->
+    <section id="liefermax" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block bg-red-100 text-red-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                        HAUPTPRODUKT
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6 flex items-center gap-4">
+                        <img src="assets/images/liefermax-logo.png" alt="LieferMax Logo" class="h-16 w-16 object-contain">
+                        LieferMax <span class="gradient-text">App</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        LieferMax ist eine Apple App mit der Ihre Lieferfahrer den kompletten Auslieferungsprozess optimiert steuern können. Ihr Tourenablauf wird durch die interne Navigation deutlich beschleunigt.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Voll- und Leergutfahrten, sauberes Disponieren und natürlich der Verkauf direkt vom LKW, runden das System professionell ab. Vor allem das Rückerfassen der Lieferungen im Büro entfallen komplett.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Lieferscheine und Rechnungen können über den mobilen Thermodrucker ausgegeben oder papierlos direkt per Mail zum Kunden geschickt werden. Die ebenfalls automatisch erstellten PDF Lieferscheine und Rechnungen werden wie von Zauberhand in Ihrem Dokumenten-Archiv abgelegt.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Aus Sicherheitsgründen sehen wir von Android Betriebssystemen ab. LieferMax kann mit drink.3000 und drink.PRO von COPA SYSTEME und bestimmt auch mit Ihrer Warenwirtschaft arbeiten, fragen Sie uns einfach.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed font-semibold">
+                        Diese App werden Ihre Mitarbeiter LIEBEN.
+                    </p>
+                    
+                    <div class="bg-red-50 rounded-2xl p-6 mb-8">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">Hauptfunktionen</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Digitale Lieferscheine & Rechnungen</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Integrierte Navigation</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Barcode-Scanner</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Unterschriftenfunktion</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">E-Mail & Druck-Versand</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">DMS Archivierung</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Offene Posten Verwaltung</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-red-600 mt-1"></i>
+                                <span class="text-gray-700">Zeiterfassung</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Screenshot Thumbnail - centered in its own div -->
+                    <div class="mb-8 flex flex-col items-center">
+                        <img src="assets/images/liefermax-screenshots/1.png" alt="LieferMax App Screenshot" class="w-1/2 rounded-2xl shadow-2xl cursor-pointer hover:scale-105 transition-transform" onclick="openCarousel(0)" loading="lazy">
+                        <p class="text-gray-500 text-sm mt-4 text-center">Klicken Sie auf das Bild, um alle Screenshots zu sehen</p>
+                    </div>
+
+                </div>
+                <div>
+                    <div class="bg-gradient-to-br from-red-500 to-red-400 rounded-3xl p-8 text-white">
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-6 mb-6">
+                            <h3 class="text-2xl font-bold mb-4">Leistungsverzeichnis</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Ladescheinnummer-basierte Auftragsöffnung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Kundenübersicht mit Druckfunktion</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Start-/Endkilometer Erfassung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Sortierte Absatzstätten aus Warenwirtschaft</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Maps-Navigation zur Absatzstätte</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Barkassierung offener Rechnungen</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Abladeliste (Vollgut) mit Barcodescanner</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Aufladeliste (Leergut/Vollgut)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Unterschriftspflicht (konfigurierbar)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Automatischer Tagesabschluss</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Lieferschein drucken/per E-Mail versenden</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Aufträge löschen mit Begründung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Endkilometerstand eingeben</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Tagesabschluss erstellen</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Leergutkennzeichnung drucken</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>W-LAN Übertragung an IIS WEB-Server</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-6 mb-6">
+                            <h3 class="text-2xl font-bold mb-4">Weitere Funktionen</h3>
+                            <ul class="space-y-3 text-sm">
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Seriennummernverwaltung via Scanner (Kohlensäure)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Leer & Vollgut-Scan Funktion</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Verrechnung von Zu- und Abschlägen</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Kumuliertes Leergut je Kunde</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Listung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Zug um Zug</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Heimdienstabwicklung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Bargeldberechnung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Offene Postenverwaltung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Rechnung, Lieferschein & Quittung per E-Mail</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>DMS Archivierung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Bruch: Fotozwang & Archivierung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Kundennotizen für das Büro</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Bewertete Lieferscheine</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Neuer Auftrag über Bestandskundenliste</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Storno mit Grundangabe</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Zeiterfassung (Tourbeginn & Ende)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Barkunden Leergutverrechnung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Digitale Belegerstellung</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fas fa-chevron-right mt-1 flex-shrink-0"></i>
+                                    <span>Lieferschein & Rechnungsnachdruck</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-sm opacity-80 mb-2">Kompatibel mit</div>
+                            <div class="font-bold text-lg mb-6">COPA drink.3000 & drink.PRO</div>
+                            <div class="flex justify-center">
+                                <img src="assets/images/TSE-liefermax.png" alt="TSE Zertifiziert" class="h-24 w-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Example Photos Section -->
+            <div class="grid md:grid-cols-2 gap-8 mt-16">
+                <div class="relative group overflow-hidden rounded-2xl shadow-xl">
+                    <img src="assets/images/Auslieferung_fahrer_01.jpg" alt="Fahrer mit LieferMax App bei der Auslieferung" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-white font-semibold text-lg">LieferMax im Einsatz</p>
+                        <p class="text-gray-200 text-sm">Professionelle Auslieferung mit digitaler Unterstützung</p>
+                    </div>
+                </div>
+                <div class="relative group overflow-hidden rounded-2xl shadow-xl">
+                    <img src="assets/images/Auslieferung_Beispiel_Foto.jpg" alt="Getränkeauslieferung mit LieferMax" class="w-full h-80 object-cover transition-transform duration-300 group-hover:scale-105">
+                    <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-6">
+                        <p class="text-white font-semibold text-lg">Effiziente Getränkelogistik</p>
+                        <p class="text-gray-200 text-sm">Schnelle und zuverlässige Lieferung beim Kunden</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LieferMax-CHECK -->
+    <section id="check" class="py-24 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <div class="bg-gradient-to-br from-green-500 to-emerald-500 rounded-3xl p-8 text-white">
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-6">
+                            <h3 class="text-2xl font-bold mb-4">So funktioniert's</h3>
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 bg-white bg-opacity-30 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold">1</span>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold mb-1">Tour laden</div>
+                                        <div class="text-sm opacity-90">Scannen der Ladescheinnummer oder händische Eingabe</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 bg-white bg-opacity-30 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold">2</span>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold mb-1">Artikel kontrollieren</div>
+                                        <div class="text-sm opacity-90">Einfaches Anklicken und Mengeneingabe</div>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 bg-white bg-opacity-30 rounded-lg flex items-center justify-center flex-shrink-0">
+                                        <span class="font-bold">3</span>
+                                    </div>
+                                    <div>
+                                        <div class="font-semibold mb-1">Automatischer Abgleich</div>
+                                        <div class="text-sm opacity-90">Sofortige Differenzanzeige und Dokumentation</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <div class="inline-block bg-red-100 text-red-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                        LEERGUTKONTROLLE
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">
+                        LieferMax-<span class="text-red-600">CHECK</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-6 leading-relaxed">
+                        Mit LieferMax-CHECK wird die Leergutkontrolle zum Kinderspiel! Laden Sie Touren per Scan oder händischer Eingabe und kontrollieren Sie den Leergutbestand sekundenschnell.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-qrcode text-red-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">Scannen oder Eingabe</div>
+                                <div class="text-gray-600">iPad-Kamera oder manuelle Ladescheinnummer-Eingabe</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-list-check text-red-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">Intelligente Artikelliste</div>
+                                <div class="text-gray-600">Nur Artikel die auf der Tour sein müssten, ohne Mengenangabe</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-red-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-chart-line text-red-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">Sofortiger Abgleich</div>
+                                <div class="text-gray-600">Automatische Differenzberechnung und Dokumentation</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Screenshot Gallery -->
+                    <div class="mt-8">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4">Screenshots</h3>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                            <img src="assets/images/lm-check_IMG_6060.png" alt="LM-CHECK Screenshot 1" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(0)">
+                            <img src="assets/images/lm-check_IMG_6061.png" alt="LM-CHECK Screenshot 2" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(1)">
+                            <img src="assets/images/lm-check_IMG_6062.png" alt="LM-CHECK Screenshot 3" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(2)">
+                            <img src="assets/images/lm-check_IMG_6063.png" alt="LM-CHECK Screenshot 4" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(3)">
+                            <img src="assets/images/lm-check_IMG_6064.png" alt="LM-CHECK Screenshot 5" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(4)">
+                            <img src="assets/images/lm-check_IMG_6065.png" alt="LM-CHECK Screenshot 6" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-48 object-cover" onclick="openCheckCarousel(5)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LieferMax-MAP -->
+    <section id="map" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block bg-red-100 text-red-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                        GPS-TRACKING
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">
+                        LieferMax-<span class="text-red-600">MAP</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        LieferMax-MAP ist Ihr Routing-Tool, um alle Fahrzeuge über GPS-Ortung live zu verfolgen und den Lieferzustand in Echtzeit auszuwerten.
+                    </p>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <div class="bg-red-50 rounded-xl p-6">
+                            <div class="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 mb-2">Live GPS-Ortung</h3>
+                            <p class="text-gray-600 text-sm">Verfolgen Sie alle Fahrzeuge in Echtzeit auf einer Karte</p>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-6">
+                            <div class="w-12 h-12 bg-gray-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-route text-white text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 mb-2">Tourenoptimierung</h3>
+                            <p class="text-gray-600 text-sm">Optimale Routenplanung für maximale Effizienz</p>
+                        </div>
+                        <div class="bg-red-50 rounded-xl p-6">
+                            <div class="w-12 h-12 bg-red-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-chart-pie text-white text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 mb-2">Lieferstatus</h3>
+                            <p class="text-gray-600 text-sm">Auswertung des aktuellen Lieferzustands</p>
+                        </div>
+                        <div class="bg-gray-50 rounded-xl p-6">
+                            <div class="w-12 h-12 bg-gray-600 rounded-lg flex items-center justify-center mb-4">
+                                <i class="fas fa-history text-white text-xl"></i>
+                            </div>
+                            <h3 class="font-bold text-gray-900 mb-2">Historische Daten</h3>
+                            <p class="text-gray-600 text-sm">Analyse vergangener Touren und Optimierungspotenziale</p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <!-- Dashboard Screenshots -->
+                    <div class="space-y-4">
+                        <img src="assets/images/lm-map_LieferMax-Map-Dashboard-1024x487.png" alt="LM-MAP Dashboard" class="rounded-xl shadow-2xl hover:scale-105 transition cursor-pointer w-full" onclick="openImageModal('assets/images/lm-map_LieferMax-Map-Dashboard-1024x487.png')">
+                        <div class="grid grid-cols-2 gap-4">
+                            <img src="assets/images/lm-map_LieferMax-Map-1-1024x541.png" alt="LM-MAP Ansicht 1" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-64 object-cover" onclick="openImageModal('assets/images/lm-map_LieferMax-Map-1-1024x541.png')">
+                            <img src="assets/images/lm-map_LieferMax-Map-2-1024x731.png" alt="LM-MAP Ansicht 2" class="rounded-lg shadow-lg hover:scale-105 transition cursor-pointer w-full h-64 object-cover" onclick="openImageModal('assets/images/lm-map_LieferMax-Map-2-1024x731.png')">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop-Konverter -->
+    <section id="shop" class="py-24 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <div class="inline-block bg-red-100 text-red-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                    E-COMMERCE INTEGRATION
+                </div>
+                <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">
+                    Shop-<span class="text-red-600">Konverter</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+                    Wir bieten moderne View-basierte Schnittstellen zwischen Ihrem Webshop und COPA Systeme drink.3000 & drink.PRO. Wir unterstützen ShopWare 5 & 6 sowie WordPress WooCommerce in Verbindung mit COPA Systeme drink.3000 & drink.PRO.
+                </p>
+                <div class="flex justify-center items-center gap-8 flex-wrap">
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <img src="assets/images/shop-konverter_shopware.png" alt="ShopWare" class="h-12">
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <img src="assets/images/shop-konverter_WordPress-1.png" alt="WooCommerce" class="h-12">
+                    </div>
+                    <div class="bg-white rounded-xl p-6 shadow-md flex items-center">
+                        <img src="assets/images/copa_systeme_logo.png" alt="COPA Systeme" class="h-12">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 mb-12">
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                        <i class="fas fa-download text-red-600"></i>
+                        Von COPA zum Shop
+                    </h3>
+                    <p class="text-gray-600 mb-4">Das Schnittstellenprogramm überträgt von COPA nach WordPress (WooCommerce) oder ShopWare 5 diese Stammdaten:</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Artikelstammdaten:</strong> COPA Artikelnummer, Artikelname, Kurzbezeichnung 1 & 2, Langbezeichnung 1 & 2, Keywords, Verkaufseinheit, Warengruppe, Sortengruppe</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Frei definierbare Eigenschaften:</strong> Bio-Qualität, Gebinde, Gebindeart, Gebindeinhalt in ltr, Regionalität, Alkohol in % Alc, Bier-Stammwürze %, Wasser-Mineraliengehalt</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Nährwerte:</strong> Natrium, Kalium, Magnesium, Calcium, Fluorid, Chlorid, Sulfat, Nitrat, Hydrogencarbonat, Fett, gesättigte Fettsäuren, Eiweiß, Salz, Vitamin C, Brennwert, Kohlenhydrate, Zucker</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Produktdetails:</strong> Direktsaft, Fruchtgehalt, Schmeckt nach, Schmeckt zu, Charakter, Land, Jahrgang</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Bilder:</strong> Artikel Bild 1 & 2</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Lagerstand:</strong> Bestandsführung, Abverkauf</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Preise:</strong> Verschiedene Preisgruppen (Heimdienst, Gastro, ext. Privatkunde), Pfandpreis je Artikel</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Liefertag:</strong> Tourenverwalteter Tag, Stammsortiment des Kunden</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Kundenstammdaten:</strong> Automatische Anlage beliebiger Kunden oder Kundengruppen aus COPA, Willkommens-Email mit Zugangsdaten, Arbeit mit COPA Kundennummer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center gap-3">
+                        <i class="fas fa-upload text-red-600"></i>
+                        Vom Shop zu COPA
+                    </h3>
+                    <p class="text-gray-600 mb-4">Das Schnittstellenprogramm überträgt von WordPress (WooCommerce) oder ShopWare 5 nach COPA:</p>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Bestellungen:</strong> Nach Wunsch inkl. der im Shop angegebenen Preise (oder es gelten immer die in COPA definierten Preise)</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Kundendaten:</strong> Kundennummer, Kundenname und Adresse, Telefonnummer</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Bestellinformationen:</strong> Fremdbestellnummer des Shops, Kundentexte</span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fas fa-check text-green-600 mt-1"></i>
+                            <span class="text-gray-700"><strong>Automatische Kundenerkennung:</strong> Erkennt COPA eine Kundennummer wird der Auftrag auf den COPA Kunden geschrieben. Wird kein Kunde erkannt, wird der Auftrag inkl. Adresse auf eine festgelegte diverse Kundennummer geschrieben.</span>
+                        </div>
+                    </div>
+                    <div class="mt-6 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
+                        <p class="text-gray-700"><strong>Wichtig für Gastro:</strong> Es kann in den Shops unterschieden werden welche Kundengruppen Preise sehen dürfen. Konditionen werden nicht übertragen, daher bekommen Gastro Kunden in der Regel keine Preise gezeigt.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-orange-500 to-red-500 rounded-2xl p-8 text-white text-center">
+                <h3 class="text-2xl font-bold mb-4">Unterstützte Plattformen</h3>
+                <div class="flex flex-wrap justify-center gap-6 items-center">
+                    <div class="bg-white bg-opacity-20 backdrop-blur-sm px-8 py-4 rounded-lg">
+                        <div class="font-bold text-xl">ShopWare 5 & 6</div>
+                    </div>
+                    <div class="bg-white bg-opacity-20 backdrop-blur-sm px-8 py-4 rounded-lg">
+                        <div class="font-bold text-xl">WordPress WooCommerce</div>
+                    </div>
+                </div>
+                <p class="mt-6 text-lg opacity-90"><strong>Mit diesem Schnittstellenprogramm kann die Artikelpflege vollständig in COPA erledigt werden.</strong> Anpassungen direkt im Shopbackend sind nur für Rabattaktionen nötig – keine doppelte Datenpflege!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bestell-Apps -->
+    <section id="apps" class="py-24 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block bg-pink-100 text-pink-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                        MOBILE APPS
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">
+                        Bestell-<span class="text-pink-600">Apps</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Native iOS und Android Apps in Verbindung mit ShopWare und drink.3000 & drink.PRO von COPA SYSTEME. Kostengünstig auf Ihr Layout anpassbar.
+                    </p>
+                    
+                    <div class="bg-pink-50 rounded-2xl p-6 mb-8">
+                        <h3 class="text-xl font-bold text-gray-900 mb-4">App-Features</h3>
+                        <div class="grid md:grid-cols-2 gap-3">
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-mobile-alt text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Offline-Fähigkeit</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-list text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Listeneingabe (+/- & Ziffer)</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-image text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Produktfotos</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-info-circle text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Detailbeschreibungen</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-euro-sign text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Listenpreisanzeige</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-filter text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Produkt-Attribute & Filter</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-search text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Artikelnummern-Suche</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-barcode text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">EAN/GTIN Suche</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-warehouse text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Bestandsabgleich</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-heart text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">"Meine Lieblinge"</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-truck text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Liefertaganzeige</span>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fas fa-bell text-pink-600"></i>
+                                <span class="text-gray-700 text-sm">Push Notifications</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store" class="h-12">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" class="h-12">
+                    </div>
+                </div>
+                <div>
+                    <!-- App Screenshots -->
+                    <div class="space-y-4 mb-8">
+                        <img src="assets/images/FZAPPNLetter-1024x763.png" alt="Bestell-App Hauptansicht" class="w-full rounded-2xl shadow-2xl cursor-pointer hover:scale-105 transition-transform" onclick="openImageModal('assets/images/FZAPPNLetter-1024x763.png')" loading="lazy">
+                        <img src="assets/images/Bildschirmfoto-2021-02-25-um-13.27.16.png" alt="Bestell-App Details" class="w-full rounded-xl shadow-lg cursor-pointer hover:scale-105 transition-transform" onclick="openImageModal('assets/images/Bildschirmfoto-2021-02-25-um-13.27.16.png')" loading="lazy">
+                    </div>
+
+                    <div class="bg-gradient-to-br from-pink-500 to-purple-500 rounded-3xl p-8 text-white">
+                        <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-6 mb-6">
+                            <h3 class="text-2xl font-bold mb-4">Vorteile</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle mt-1"></i>
+                                    <span>Schneller Check-Out ohne AGB-Bestätigung</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle mt-1"></i>
+                                    <span>Kundenstammsortiment auf Startseite</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle mt-1"></i>
+                                    <span>Neukundenanlage über API</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle mt-1"></i>
+                                    <span>Layout über Einkaufswelten editierbar</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-check-circle mt-1"></i>
+                                    <span>Kostengünstige Anpassung an Ihr Design</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-sm opacity-80">Teure Programmierungen entfallen – nutzen Sie unsere bestehenden Apps!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kassen-Konverter -->
+    <section id="kasse" class="py-24 px-4 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <div class="inline-block bg-cyan-100 text-cyan-700 px-4 py-2 rounded-full mb-4 font-semibold text-sm">
+                        KASSENANBINDUNG
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-black text-gray-900 mb-6">
+                        Kassen-<span class="text-cyan-600">Konverter</span>
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+                        Sie wollen Ihre Getränke-Markt-Kasse günstig mit COPA SYSTEME verbinden? Artikel und Umsätze synchron halten? Hier ist Ihre Lösung!
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-sync text-cyan-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">Automatische Synchronisation</div>
+                                <div class="text-gray-600">Artikel und Umsätze werden automatisch zwischen Kasse und COPA abgeglichen</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-euro-sign text-cyan-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">Kostengünstige Lösung</div>
+                                <div class="text-gray-600">Günstige Anbindung Ihrer bestehenden Kassensysteme</div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 bg-cyan-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-database text-cyan-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <div class="font-bold text-gray-900 mb-1">COPA Integration</div>
+                                <div class="text-gray-600">Nahtlose Verbindung mit drink.3000 und drink.PRO</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="contact.html" class="inline-flex items-center gap-2 bg-cyan-600 text-white px-8 py-4 rounded-lg font-bold hover:bg-cyan-700 transition">
+                        Mehr erfahren <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                <div>
+                    <div class="bg-gradient-to-br from-cyan-500 to-teal-500 rounded-3xl p-8 text-white aspect-square flex items-center justify-center">
+                        <div class="text-center">
+                            <i class="fas fa-cash-register text-8xl mb-6 opacity-90"></i>
+                            <h3 class="text-3xl font-bold mb-4">Kasse & COPA</h3>
+                            <p class="text-lg opacity-90">Perfekt synchronisiert</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-4 gradient-bg">
+        <div class="max-w-4xl mx-auto text-center text-white">
+            <h2 class="text-4xl md:text-5xl font-black mb-6">
+                Bereit für die Digitalisierung?
+            </h2>
+            <p class="text-xl mb-8 text-gray-100">
+                Vereinbaren Sie jetzt eine kostenlose Demo und erleben Sie LieferMax in Aktion.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="contact.html" class="bg-white text-red-600 px-10 py-4 rounded-lg font-bold text-lg hover:shadow-2xl transition transform hover:scale-105 inline-block">
+                    <i class="fas fa-calendar-check mr-2"></i>Demo vereinbaren
+                </a>
+                <a href="contact.html" class="bg-red-700 bg-opacity-50 backdrop-blur-sm text-white px-10 py-4 rounded-lg font-bold text-lg hover:bg-opacity-70 transition border-2 border-white border-opacity-30">
+                    <i class="fas fa-phone mr-2"></i>Jetzt anrufen
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold gradient-text mb-4">LieferMax</h3>
+                    <p class="text-gray-400">
+                        Digitale Getränkelogistik mit nahtloser COPA-Integration.
+                    </p>
+                    <div class="mt-4">
+                        <div class="text-sm text-gray-500 mb-2">An der Leiten 4</div>
+                        <div class="text-sm text-gray-500 mb-2">D-87672 Roßhaupten</div>
+                        <div class="text-sm text-gray-400">Tel.: 08367 – 91 39 187</div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Rechtliches</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="impressum.html" class="hover:text-red-400 transition">Impressum</a></li>
+                        <li><a href="datenschutz.html" class="hover:text-red-400 transition">Datenschutz</a></li>
+                        <li><a href="agb.html" class="hover:text-red-400 transition">AGB</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Produkte</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="products.html" class="hover:text-red-400 transition">Alle Produkte</a></li>
+                        <li><a href="integration.html" class="hover:text-red-400 transition">COPA Integration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Kontakt</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="contact.html" class="hover:text-red-400 transition">Kontakt</a></li>
+                        <li><a href="mailto:info@liefermax.com" class="hover:text-red-400 transition">info@liefermax.com</a></li>
+                        <li><a href="tel:+4983679139187" class="hover:text-red-400 transition">08367 – 91 39 187</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0"> 2026 LieferMax GmbH. Alle Rechte vorbehalten.</p>
+                <div class="flex gap-6">
+                    <a href="mailto:info@liefermax.com" class="text-gray-400 hover:text-red-400 transition" title="E-Mail an LieferMax"><i class="fas fa-envelope text-2xl"></i></a>
+                    <a href="tel:+4983679139187" class="text-gray-400 hover:text-red-400 transition" title="Anrufen"><i class="fas fa-phone text-2xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Carousel Modal -->
+    <div id="carouselModal" class="hidden fixed inset-0 bg-black bg-opacity-95 z-50 flex items-center justify-center p-4 sm:p-8">
+        <div class="relative max-w-4xl w-full">
+            <!-- Close Button - Always visible inside modal -->
+            <button onclick="closeCarousel()" class="absolute -top-3 -right-3 sm:top-0 sm:right-0 bg-red-600 hover:bg-red-700 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl transition z-10 shadow-lg">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <!-- Carousel Container -->
+            <div class="relative mt-8">
+                <!-- Main Image -->
+                <img id="carouselImage" src="" alt="Screenshot" class="w-full max-h-[60vh] sm:max-h-[70vh] object-contain rounded-lg shadow-2xl">
+                
+                <!-- Previous Button - Mobile optimized -->
+                <button onclick="previousImage()" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 sm:p-4 rounded-full backdrop-blur-sm transition">
+                    <i class="fas fa-chevron-left text-lg sm:text-2xl"></i>
+                </button>
+                
+                <!-- Next Button - Mobile optimized -->
+                <button onclick="nextImage()" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 sm:p-4 rounded-full backdrop-blur-sm transition">
+                    <i class="fas fa-chevron-right text-lg sm:text-2xl"></i>
+                </button>
+                
+                <!-- Image Counter -->
+                <div class="absolute bottom-2 sm:bottom-4 left-1/2 -translate-x-1/2 bg-black bg-opacity-50 text-white px-3 py-1 sm:px-4 sm:py-2 rounded-full backdrop-blur-sm text-sm sm:text-base">
+                    <span id="imageCounter">1 / 20</span>
+                </div>
+            </div>
+            
+            <!-- Thumbnail Strip - Hidden on mobile for better performance -->
+            <div class="mt-4 overflow-x-auto hidden sm:block">
+                <div id="thumbnailStrip" class="flex gap-2 justify-center pb-2">
+                    <!-- Thumbnails will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHECK Carousel Modal -->
+    <div id="checkCarouselModal" class="hidden fixed inset-0 bg-black bg-opacity-95 z-50 flex items-center justify-center p-4 sm:p-8">
+        <div class="relative max-w-4xl w-full">
+            <button onclick="closeCheckCarousel()" class="absolute -top-3 -right-3 sm:top-0 sm:right-0 bg-red-600 hover:bg-red-700 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl transition z-10 shadow-lg">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="relative mt-8">
+                <img id="checkCarouselImage" src="" alt="Screenshot" class="w-full max-h-[60vh] sm:max-h-[70vh] object-contain rounded-lg shadow-2xl">
+                <button onclick="previousCheckImage()" class="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 sm:p-4 rounded-full backdrop-blur-sm transition">
+                    <i class="fas fa-chevron-left text-lg sm:text-2xl"></i>
+                </button>
+                <button onclick="nextCheckImage()" class="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 bg-white bg-opacity-20 hover:bg-opacity-30 text-white p-2 sm:p-4 rounded-full backdrop-blur-sm transition">
+                    <i class="fas fa-chevron-right text-lg sm:text-2xl"></i>
+                </button>
+                <div class="absolute bottom-2 sm:bottom-4 left-1/2 -translate-x-1/2 bg-black bg-opacity-50 text-white px-3 py-1 sm:px-4 sm:py-2 rounded-full backdrop-blur-sm text-sm sm:text-base">
+                    <span id="checkImageCounter">1 / 6</span>
+                </div>
+            </div>
+            <div class="mt-4 overflow-x-auto hidden sm:block">
+                <div id="checkThumbnailStrip" class="flex gap-2 justify-center pb-2"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Simple Image Modal (for MAP) -->
+    <div id="imageModal" class="hidden fixed inset-0 bg-black bg-opacity-95 z-50 flex items-center justify-center p-4 sm:p-8" onclick="closeImageModal()">
+        <div class="relative max-w-6xl max-h-full">
+            <button onclick="closeImageModal()" class="absolute -top-3 -right-3 sm:top-0 sm:right-0 bg-red-600 hover:bg-red-700 text-white w-12 h-12 rounded-full flex items-center justify-center text-2xl transition z-10 shadow-lg">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="modalImage" src="" alt="Screenshot" class="max-w-full max-h-[80vh] rounded-lg shadow-2xl mt-8">
+        </div>
+    </div>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        const screenshots = [
+            'assets/images/liefermax-screenshots/1.png',
+            'assets/images/liefermax-screenshots/2.png',
+            'assets/images/liefermax-screenshots/3.png',
+            'assets/images/liefermax-screenshots/4.png',
+            'assets/images/liefermax-screenshots/5.png',
+            'assets/images/liefermax-screenshots/6.png',
+            'assets/images/liefermax-screenshots/7.png',
+            'assets/images/liefermax-screenshots/8.png',
+            'assets/images/liefermax-screenshots/9.png',
+            'assets/images/liefermax-screenshots/10.png',
+            'assets/images/liefermax-screenshots/11.png',
+            'assets/images/liefermax-screenshots/12.png',
+            'assets/images/liefermax-screenshots/13.png',
+            'assets/images/liefermax-screenshots/14.png',
+            'assets/images/liefermax-screenshots/15.png',
+            'assets/images/liefermax-screenshots/16.png',
+            'assets/images/liefermax-screenshots/17.png',
+            'assets/images/liefermax-screenshots/18.png',
+            'assets/images/liefermax-screenshots/19.png',
+            'assets/images/liefermax-screenshots/20.png'
+        ];
+        
+        let currentImageIndex = 0;
+        
+        function openCarousel(index) {
+            currentImageIndex = index;
+            document.getElementById('carouselModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            updateCarouselImage();
+            generateThumbnails();
+        }
+        
+        function closeCarousel() {
+            document.getElementById('carouselModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        
+        function nextImage() {
+            currentImageIndex = (currentImageIndex + 1) % screenshots.length;
+            updateCarouselImage();
+        }
+        
+        function previousImage() {
+            currentImageIndex = (currentImageIndex - 1 + screenshots.length) % screenshots.length;
+            updateCarouselImage();
+        }
+        
+        function goToImage(index) {
+            currentImageIndex = index;
+            updateCarouselImage();
+        }
+        
+        function updateCarouselImage() {
+            document.getElementById('carouselImage').src = screenshots[currentImageIndex];
+            document.getElementById('imageCounter').textContent = `${currentImageIndex + 1} / ${screenshots.length}`;
+            
+            // Update active thumbnail
+            const thumbnails = document.querySelectorAll('.thumbnail');
+            thumbnails.forEach((thumb, index) => {
+                if (index === currentImageIndex) {
+                    thumb.classList.add('ring-4', 'ring-red-500');
+                    thumb.classList.remove('opacity-50');
+                } else {
+                    thumb.classList.remove('ring-4', 'ring-red-500');
+                    thumb.classList.add('opacity-50');
+                }
+            });
+        }
+        
+        function generateThumbnails() {
+            const strip = document.getElementById('thumbnailStrip');
+            if (strip.children.length === 0) {
+                screenshots.forEach((src, index) => {
+                    const thumb = document.createElement('img');
+                    thumb.dataset.src = src; // Use data-src for lazy loading
+                    thumb.className = 'thumbnail w-16 h-16 object-cover rounded cursor-pointer hover:opacity-100 transition bg-gray-800';
+                    thumb.onclick = () => goToImage(index);
+                    strip.appendChild(thumb);
+                    
+                    // Lazy load thumbnails
+                    if ('IntersectionObserver' in window) {
+                        const observer = new IntersectionObserver((entries) => {
+                            entries.forEach(entry => {
+                                if (entry.isIntersecting) {
+                                    const img = entry.target;
+                                    img.src = img.dataset.src;
+                                    observer.unobserve(img);
+                                }
+                            });
+                        });
+                        observer.observe(thumb);
+                    } else {
+                        thumb.src = src; // Fallback for older browsers
+                    }
+                });
+            }
+        }
+        
+        // Keyboard navigation
+        document.addEventListener('keydown', function(e) {
+            if (!document.getElementById('carouselModal').classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') nextImage();
+                if (e.key === 'ArrowLeft') previousImage();
+                if (e.key === 'Escape') closeCarousel();
+            }
+            if (!document.getElementById('checkCarouselModal').classList.contains('hidden')) {
+                if (e.key === 'ArrowRight') nextCheckImage();
+                if (e.key === 'ArrowLeft') previousCheckImage();
+                if (e.key === 'Escape') closeCheckCarousel();
+            }
+            if (!document.getElementById('imageModal').classList.contains('hidden')) {
+                if (e.key === 'Escape') closeImageModal();
+            }
+        });
+
+        // CHECK Carousel Functions
+        const checkScreenshots = [
+            'assets/images/lm-check_IMG_6060.png',
+            'assets/images/lm-check_IMG_6061.png',
+            'assets/images/lm-check_IMG_6062.png',
+            'assets/images/lm-check_IMG_6063.png',
+            'assets/images/lm-check_IMG_6064.png',
+            'assets/images/lm-check_IMG_6065.png'
+        ];
+        
+        let currentCheckIndex = 0;
+        
+        function openCheckCarousel(index) {
+            currentCheckIndex = index;
+            document.getElementById('checkCarouselModal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            updateCheckCarouselImage();
+            generateCheckThumbnails();
+        }
+        
+        function closeCheckCarousel() {
+            document.getElementById('checkCarouselModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+        
+        function nextCheckImage() {
+            currentCheckIndex = (currentCheckIndex + 1) % checkScreenshots.length;
+            updateCheckCarouselImage();
+        }
+        
+        function previousCheckImage() {
+            currentCheckIndex = (currentCheckIndex - 1 + checkScreenshots.length) % checkScreenshots.length;
+            updateCheckCarouselImage();
+        }
+        
+        function goToCheckImage(index) {
+            currentCheckIndex = index;
+            updateCheckCarouselImage();
+        }
+        
+        function updateCheckCarouselImage() {
+            document.getElementById('checkCarouselImage').src = checkScreenshots[currentCheckIndex];
+            document.getElementById('checkImageCounter').textContent = `${currentCheckIndex + 1} / ${checkScreenshots.length}`;
+            
+            const thumbnails = document.querySelectorAll('.check-thumbnail');
+            thumbnails.forEach((thumb, index) => {
+                if (index === currentCheckIndex) {
+                    thumb.classList.add('ring-4', 'ring-red-500');
+                    thumb.classList.remove('opacity-50');
+                } else {
+                    thumb.classList.remove('ring-4', 'ring-red-500');
+                    thumb.classList.add('opacity-50');
+                }
+            });
+        }
+        
+        function generateCheckThumbnails() {
+            const strip = document.getElementById('checkThumbnailStrip');
+            if (strip.children.length === 0) {
+                checkScreenshots.forEach((src, index) => {
+                    const thumb = document.createElement('img');
+                    thumb.dataset.src = src;
+                    thumb.className = 'check-thumbnail w-16 h-16 object-cover rounded cursor-pointer hover:opacity-100 transition bg-gray-800';
+                    thumb.onclick = () => goToCheckImage(index);
+                    strip.appendChild(thumb);
+                    
+                    if ('IntersectionObserver' in window) {
+                        const observer = new IntersectionObserver((entries) => {
+                            entries.forEach(entry => {
+                                if (entry.isIntersecting) {
+                                    const img = entry.target;
+                                    img.src = img.dataset.src;
+                                    observer.unobserve(img);
+                                }
+                            });
+                        });
+                        observer.observe(thumb);
+                    } else {
+                        thumb.src = src;
+                    }
+                });
+            }
+        }
+
+        // Simple Image Modal Functions (for MAP)
+        function openImageModal(imageSrc) {
+            document.getElementById('imageModal').classList.remove('hidden');
+            document.getElementById('modalImage').src = imageSrc;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageModal() {
+            document.getElementById('imageModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+    </script>
+</body>
+</html>

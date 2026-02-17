@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt - LieferMax</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        :root {
+            --primary-red: #D32F2F;
+            --primary-gray: #333333;
+            --secondary-gray: #666666;
+            --light-bg: #F5F5F5;
+            --border: #E0E0E0;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #D32F2F 0%, #E57373 100%);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #D32F2F 0%, #E57373 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .input-focus:focus {
+            outline: none;
+            border-color: #D32F2F;
+            box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <div class="flex items-center space-x-3"><img src="assets/images/logo.jpg" alt="LieferMax Logo" class="h-12 w-12 rounded-lg"><h1 class="text-3xl font-bold text-gray-800">LieferMax</h1></div>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="index.html" class="text-gray-600 hover:text-red-600 font-medium transition">Home</a>
+                        <a href="products.html#liefermax" class="text-gray-600 hover:text-red-600 font-medium transition">LieferMax</a>
+                        <a href="products.html#check" class="text-gray-600 hover:text-red-600 font-medium transition">LM-CHECK</a>
+                        <a href="products.html#map" class="text-gray-600 hover:text-red-600 font-medium transition">LM-MAP</a>
+                        <a href="products.html#shop" class="text-gray-600 hover:text-red-600 font-medium transition">ShopWare & WooCommerce</a>
+                        <a href="products.html#apps" class="text-gray-600 hover:text-red-600 font-medium transition">Bestell App</a>
+                        <a href="https://apps.apple.com/de/app/liefermax/id1349464950" target="_blank" class="gradient-bg text-white px-6 py-3 rounded-lg font-semibold hover:shadow-lg transition">
+                            App testen
+                        </a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-red-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200 py-4">
+                <div class="flex flex-col space-y-4 px-4">
+                    <a href="index.html" class="text-gray-600 hover:text-red-600 font-medium transition py-2">Home</a>
+                    <a href="products.html#liefermax" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LieferMax</a>
+                    <a href="products.html#check" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LM-CHECK</a>
+                    <a href="products.html#map" class="text-gray-600 hover:text-red-600 font-medium transition py-2">LM-MAP</a>
+                    <a href="products.html#shop" class="text-gray-600 hover:text-red-600 font-medium transition py-2">ShopWare & WooCommerce</a>
+                    <a href="products.html#apps" class="text-gray-600 hover:text-red-600 font-medium transition py-2">Bestell App</a>
+                    <a href="https://apps.apple.com/de/app/liefermax/id1349464950" target="_blank" class="gradient-bg text-white px-6 py-3 rounded-lg font-semibold text-center hover:shadow-lg transition">App testen</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg pt-32 pb-20 px-4">
+        <div class="max-w-7xl mx-auto text-center text-white">
+            <h1 class="text-5xl md:text-6xl font-bold mb-6">Kontaktieren Sie uns</h1>
+            <p class="text-xl text-gray-100 max-w-3xl mx-auto">
+                Wir sind für Sie da! Schreiben Sie uns oder rufen Sie an – unser Team hilft Ihnen gerne weiter.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 px-4 -mt-10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Form -->
+                <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">Nachricht senden</h2>
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Vorname</label>
+                                <input type="text" name="firstname" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition" placeholder="Ihr Vorname" required>
+                            </div>
+                            <div>
+                                <label class="block text-gray-700 font-semibold mb-2">Nachname</label>
+                                <input type="text" name="lastname" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition" placeholder="Ihr Nachname" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">E-Mail</label>
+                            <input type="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition" placeholder="ihre.email@firma.de" required>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Telefon (optional)</label>
+                            <input type="tel" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition" placeholder="+49 ...">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Betreff</label>
+                            <select class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition">
+                                <option>Allgemeine Anfrage</option>
+                                <option>Support</option>
+                                <option>Business Anfrage</option>
+                                <option>Partnerschaft</option>
+                                <option>Feedback</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-gray-700 font-semibold mb-2">Nachricht</label>
+                            <textarea name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg input-focus transition" placeholder="Wie können wir Ihnen helfen?" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full gradient-bg text-white py-4 rounded-lg font-bold text-lg hover:shadow-lg transition transform hover:scale-105">
+                            <i class="fas fa-paper-plane mr-2"></i>Nachricht senden
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="space-y-6">
+                    
+                    <!-- Contact Cards -->
+                    <div class="card-hover bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex items-start">
+                            <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone text-white text-xl"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Telefon</h3>
+                                <p class="text-gray-600 mb-2">Rufen Sie uns an</p>
+                                <a href="tel:+4983679139187" class="text-red-600 font-semibold text-lg hover:text-red-700">
+                                    08367 – 91 39 187
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex items-start">
+                            <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-envelope text-white text-xl"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">E-Mail</h3>
+                                <p class="text-gray-600 mb-2">Schreiben Sie uns – wir antworten innerhalb von 24h</p>
+                                <a href="mailto:info@liefermax.com" class="text-red-600 font-semibold text-lg hover:text-red-700">
+                                    info@liefermax.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex items-start">
+                            <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-marker-alt text-white text-xl"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Adresse</h3>
+                                <p class="text-gray-600 mb-2">Unser Hauptsitz</p>
+                                <p class="text-gray-700 font-semibold">
+                                    An der Leiten 4<br>
+                                    87672 Roßhaupten, Deutschland
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white rounded-2xl shadow-lg p-8">
+                        <div class="flex items-start">
+                            <div class="w-14 h-14 gradient-bg rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-white text-xl"></i>
+                            </div>
+                            <div class="ml-6">
+                                <h3 class="text-xl font-bold text-gray-900 mb-2">Geschäftszeiten</h3>
+                                <p class="text-gray-600 mb-3">Kontaktieren Sie uns während unserer Bürozeiten</p>
+                                <div class="space-y-1 text-gray-700">
+                                    <div class="flex justify-between">
+                                        <span class="font-semibold">Büro:</span>
+                                        <span>Mo-Fr 9-17 Uhr</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span class="font-semibold">E-Mail:</span>
+                                        <span>Jederzeit</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Finden Sie uns</h2>
+                <p class="text-xl text-gray-600">An der Leiten 4, 87672 Roßhaupten</p>
+            </div>
+            <div class="rounded-2xl overflow-hidden shadow-2xl h-96">
+                <iframe 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    scrolling="no" 
+                    marginheight="0" 
+                    marginwidth="0" 
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=10.7136%2C47.6527%2C10.7176%2C47.6547&layer=mapnik&marker=47.6537%2C10.7156" 
+                    style="border: 0;"
+                    title="LieferMax GmbH Standort">
+                </iframe>
+                <div class="text-xs text-gray-500 mt-2 text-center">
+                    <a href="https://www.openstreetmap.org/?mlat=47.6537&mlon=10.7156#map=18/47.6537/10.7156" target="_blank" rel="noopener" class="text-red-600 hover:underline">
+                        Größere Karte anzeigen
+                    </a> | Karte: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" class="text-red-600 hover:underline">OpenStreetMap</a> Mitwirkende
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold gradient-text mb-4">LieferMax</h3>
+                    <p class="text-gray-400">
+                        Digitale Getränkelogistik mit nahtloser COPA-Integration.
+                    </p>
+                    <div class="mt-4">
+                        <div class="text-sm text-gray-500 mb-2">An der Leiten 4</div>
+                        <div class="text-sm text-gray-500 mb-2">D-87672 Roßhaupten</div>
+                        <div class="text-sm text-gray-400">Tel.: 08367 – 91 39 187</div>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Rechtliches</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="impressum.html" class="hover:text-red-400 transition">Impressum</a></li>
+                        <li><a href="datenschutz.html" class="hover:text-red-400 transition">Datenschutz</a></li>
+                        <li><a href="agb.html" class="hover:text-red-400 transition">AGB</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Produkte</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="products.html" class="hover:text-red-400 transition">Alle Produkte</a></li>
+                        <li><a href="integration.html" class="hover:text-red-400 transition">COPA Integration</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Kontakt</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="contact.html" class="hover:text-red-400 transition">Kontakt</a></li>
+                        <li><a href="mailto:info@liefermax.com" class="hover:text-red-400 transition">info@liefermax.com</a></li>
+                        <li><a href="tel:+4983679139187" class="hover:text-red-400 transition">08367 – 91 39 187</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2026 LieferMax GmbH. Alle Rechte vorbehalten.</p>
+                <div class="flex gap-6">
+                    <a href="mailto:info@liefermax.com" class="text-gray-400 hover:text-red-400 transition" title="E-Mail an LieferMax"><i class="fas fa-envelope text-2xl"></i></a>
+                    <a href="tel:+4983679139187" class="text-gray-400 hover:text-red-400 transition" title="Anrufen"><i class="fas fa-phone text-2xl"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
